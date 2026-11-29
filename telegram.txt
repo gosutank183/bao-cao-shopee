@@ -1,26 +1,26 @@
-📊 Báo cáo thời trang hot – 28/11/2026
+📊 Báo cáo thời trang hot – 29/11/2026
 
 1. Áo dài truyền thống và cách tân mùa Tết
-Báo chí ghi nhận mặt hàng áo dài đang bán rất chạy khi mùa mua sắm Tết bắt đầu nóng lên trên các sàn thương mại điện tử.
-Hook: Muốn chụp bộ ảnh Tết nghìn like mà chưa biết chọn dáng áo dài nào tôn dáng, xem ngay 3 gợi ý này!
+Báo chí ghi nhận sức mua tăng mạnh trên các sàn thương mại điện tử phục vụ nhu cầu diện lễ hội cuối năm.
+Hook: Đừng đợi sát Tết mới mua áo dài, xem ngay 3 mẫu tôn dáng không lo bị tăng giá này!
 
-2. Áo khoác dạ dáng dài mùa đông
-Được các chuyên trang thời trang lăng xê mạnh mẽ kết hợp thời tiết chuyển lạnh, mang đến phong cách sang chảnh ấm áp.
-Hook: Miền Bắc trở rét rồi, mặc áo dạ dáng dài sao cho sang mà không bị dìm chiều cao?
+2. Áo dạ dáng dài mùa đông
+Xu hướng biến tấu áo dạ dài được tạp chí thời trang đẩy mạnh kết hợp thời tiết miền Bắc rét sâu dưới 10 độ C.
+Hook: Bí kíp mặc áo dạ dài chuẩn thanh lịch cho hội nấm lùn không lo bị nuốt dáng.
 
-3. Trang phục giữ ấm mùa rét sâu (áo phao, đồ len giữ nhiệt)
-Không khí lạnh mạnh liên tục tăng cường khiến nền nhiệt miền Bắc hạ sâu dưới 10 đến 15 độ C, nhu cầu giữ ấm là thiết yếu theo xu hướng thời tiết.
-Hook: Dự báo nhiệt độ hạ sâu dưới 15 độ, đây là set đồ giữ nhiệt vừa ấm vừa nhẹ ai cũng nên sắm!
+3. Đồ thời trang giữ ấm dày dặn
+Nhu cầu áo khoác phao, áo len tăng đột biến theo xu hướng nhiều đợt không khí lạnh tăng cường liên tục.
+Hook: Miền Bắc rét dưới 10 độ thì mặc gì vừa ấm vừa lên hình triệu view?
 
-4. Đồ thiết kế từ thương hiệu nội địa (Local Brand)
-Các thương hiệu thời trang Việt đẩy mạnh mẫu mã thu đông và chiến lược kinh doanh linh hoạt dịp lễ hội cuối năm trên sàn số.
-Hook: Ủng hộ đồ thiết kế Việt: 3 mẫu váy áo dự tiệc cuối năm trên Shopee vừa sang vừa tôn dáng!
+4. Trang phục phong cách thiết kế thời trang Việt
+Sức hút lan tỏa từ tuần lễ thời trang quốc tế thu đông giúp sản phẩm thời trang nội địa trên sàn nhận nhiều chú ý.
+Hook: Cận cảnh set đồ thời trang Việt đang được săn đón sau tuần lễ thời trang thu đông.
 
-5. Thời trang phong cách bền vững và đồ Vintage
-Giới trẻ chuyển hướng chuộng phong cách cổ điển, đồ bền đẹp thay vì chạy theo quần áo siêu rẻ nhưng chất lượng kém.
-Hook: Thay vì mua đồ mặc một lần rồi bỏ, thử ngay cách phối đồ phong cách vintage cực chất này!
+5. Đồ phong cách si và vintage
+Xu hướng tiêu dùng tiết kiệm và thời trang bền vững thúc đẩy giới trẻ săn tìm các món đồ phong cách cổ điển.
+Hook: Phối 3 outfit phong cách vintage cực chất mà giá chỉ bằng một cốc trà sữa!
 
-Xu hướng và sự kiện sắp tới:
-Các nhãn hàng đẩy mạnh mô hình mua sắm kết hợp giải trí, tăng cường livestream và video ngắn đón đầu mùa mua sắm Tết cùng siêu sale 12/12. Thời tiết miền Bắc tiếp tục rét đậm mở ra cơ hội lớn cho các dòng sản phẩm thời trang giữ nhiệt mùa đông.
+Xu hướng nổi bật: Video ngắn và livestream bán hàng liên tục nhiều giờ đang là tâm điểm kích cầu mua sắm.
+Sự kiện sắp tới: Đợt mua sắm cao điểm đón Tết và các đợt không khí lạnh tiếp tục tạo sóng tiêu dùng thời trang.
 
-Báo cáo đầy đủ: https://github.com/gosutank183/bao-cao-shopee/blob/main/bao-cao/2026-11-28.md
+Báo cáo đầy đủ: https://github.com/gosutank183/bao-cao-shopee/blob/main/bao-cao/2026-11-29.md
