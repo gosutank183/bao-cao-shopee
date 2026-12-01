@@ -1,26 +1,29 @@
-📊 Báo cáo thời trang hot – 30/11/2026
+📊 Báo cáo thời trang hot – 01/12/2026
 
-1. Áo dài Tết và trang phục truyền thống
-Lý do: Nhu cầu sắm sửa đồ Tết bắt đầu bùng nổ trên sàn thương mại điện tử, áo dài đang là dòng sản phẩm bán chạy top đầu.
-Hook video: Còn chưa đầy hai tháng nữa tới Tết rồi, chọn ngay ba mẫu áo dài cực tôn dáng này kẻo cháy hàng nhé!
+1. Áo dài truyền thống và cách tân diện Tết
+Nhu cầu sắm Tết bắt đầu bùng nổ, áo dài là mặt hàng bán chạy hàng đầu trên sàn thương mại điện tử.
+Hook video: Đừng đợi đến sát Tết mới săn áo dài, xem ngay mẫu áo dài tôn dáng đang cực hot này!
 
-2. Thời trang mùa đông dầy dặn và đồ giữ nhiệt
-Lý do: Miền Bắc liên tục đón không khí lạnh tăng cường dồn dập, nhiệt độ giảm sâu khiến nhu cầu trang phục giữ ấm tăng mạnh.
-Hook video: Miền Bắc rét dồn dập dưới 10 độ thì mặc gì vừa ấm vừa đẹp? Xem ngay bốn gợi ý outfit này!
+2. Áo dạ dài thu đông
+Miền Bắc đón không khí lạnh rét 14 đến 15 độ, nhu cầu mặc ấm kết hợp phối áo dạ dài tăng cao.
+Hook video: Trời Hà Nội chuyển rét sâu, bỏ túi ngay 3 chiêu phối áo dạ dài siêu sang này nhé!
 
-3. Thời trang đường phố phối trang sức vàng
-Lý do: Xu hướng kết hợp phụ kiện tông vàng nổi bật vào outfit streetwear cá tính đang rất phổ biến trong giới trẻ.
-Hook video: Bí quyết nâng tầm bộ outfit streetwear đơn giản trở nên sang xịn mịn chỉ nhờ một món phụ kiện này!
+3. Trang sức vàng phong cách street style
+Giới trẻ đang chuộng kết hợp phụ kiện trang sức vàng vào outfit đường phố sành điệu.
+Hook video: Nâng cấp outfit đường phố cực cuốn nhờ cách nhấn nhá phụ kiện vàng này!
 
-4. Trang phục Thu Đông màu sắc nổi bật
-Lý do: Ảnh hưởng từ Tuần lễ Thời trang Thu Đông 2026 thúc đẩy các phong cách thời trang rực rỡ sắc màu lên ngôi.
-Hook video: Mùa đông đừng chỉ mặc màu đen xám, thử ngay ba phối màu cực bắt mắt đang hot trend này!
+4. Trang phục vintage và đồ 2hand
+Sức hút từ đồ cũ hàng thùng phản ánh xu hướng thích thời trang hoài cổ độc lạ của giới trẻ.
+Hook video: Phối outfit vintage độc lạ chuẩn gu mà không lo đụng hàng với ai!
 
-5. Thời trang hàng thùng và phong cách Vintage
-Lý do: Giới trẻ tích cực ủng hộ xu hướng sống xanh và thời trang tái sử dụng độc lạ.
-Hook video: Phối đồ vintage vừa ngầu vừa tiết kiệm lại đúng chuẩn sống xanh, bạn đã thử chưa?
+5. Thời trang U40 thanh lịch
+Xu hướng tìm kiếm trang phục mùa đông vừa ấm áp vừa tôn vẻ sang trọng cho phụ nữ trung niên.
+Hook video: U40 mặc gì mùa đông để vừa ấm áp vừa giữ trọn vẻ thanh lịch?
 
-Xu hướng và sự kiện sắp tới:
-Shopee đẩy mạnh tính năng mua sắm qua video ngắn và livestream dịp cuối năm. Thị trường sắm Tết bắt đầu bước vào giai đoạn tăng tốc mạnh mẽ, đây là thời điểm vàng để đẩy mạnh các video ngắn affiliate thời trang.
+6. Đồ thời trang thiết kế thủ công
+Thời trang may đo tỉ mỉ nhận được sự chú ý lớn nhờ tính thẩm mỹ và độ tinh xảo cao.
+Hook video: Bí quyết chọn đồ thiết kế tỉ mỉ tôn dáng đẹp như may đo riêng!
 
-Báo cáo đầy đủ: https://github.com/gosutank183/bao-cao-shopee/blob/main/bao-cao/2026-11-30.md
+Shopee Live và Shopee Video là kênh bán hàng chủ lực đợt này. Trọng tâm mua sắm hướng về chiến dịch Tết 2027 và sale lớn 12.12.
+
+Báo cáo đầy đủ: https://github.com/gosutank183/bao-cao-shopee/blob/main/bao-cao/2026-12-01.md
