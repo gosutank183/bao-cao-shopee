@@ -1,26 +1,30 @@
-📊 Báo cáo thời trang hot – 04/12/2026
+📊 Báo cáo thời trang hot – 05/12/2026
 
-1. Áo dài Tết và trang phục truyền thống
-Áo dài và các món đồ truyền thống đang rục rịch lên sóng thương mại điện tử đón mùa mua sắm cuối năm.
-Hook video: Săn áo dài Tết sớm từ bây giờ để không lo cháy hàng hay tăng giá cận Tết!
+1. Set đồ Tết nữ 2027
+Xu hướng tìm kiếm trang phục Tết cho phái đẹp đang tăng vọt trên mạng xã hội khi các sàn rục rịch vào mùa sắm Tết sớm.
+Hook video: Chưa hết năm nhưng lướt đâu cũng thấy mẫu đồ Tết này, chị em xem ngay kẻo cháy hàng!
 
-2. Áo khoác cổ cao thu đông
-Không khí lạnh tràn về miền Bắc dồn dập khiến thời trang ấm áp cổ cao trở thành tâm điểm chú ý.
-Hook video: Rét đậm tràn về rồi, phối áo khoác cổ cao sao cho vừa ấm vừa tôn dáng sang xịn?
+2. Áo khoác cổ cao ngày lạnh
+Miền Bắc liên tục đón các đợt không khí lạnh tăng cường khiến nhu cầu tìm kiếm áo khoác cổ cao giữ ấm và dễ phối đồ tăng mạnh.
+Hook video: Trời trở rét rồi, bỏ túi 3 cách phối áo khoác cổ cao cực sang xịn không bị nuốt dáng nhé!
 
-3. Trang phục Y2K và phong cách hoài niệm 80s-90s
-Trào lưu chụp ảnh cổ điển bùng nổ cùng phong cách Y2K đang được giới trẻ vô cùng ưa chuộng.
-Hook video: Biến hình chuẩn phong cách Y2K hoài niệm đang gây bão giới trẻ cực đơn giản!
+3. Vest và âu phục nam lịch lãm
+Trào lưu biến hình Sato Hideo đang gây sốt trên nền tảng video ngắn, kích thích nhu cầu mua vest làm đẹp của cánh mày râu dịp cuối năm.
+Hook video: Bắt trend biến hình Sato Hideo cho người yêu chỉ với một bộ vest cực tôn dáng này!
 
-4. Trang phục màu Aqua Splash
-Gam màu tươi mát Aqua Splash là xu hướng phối đồ mới được chị em đặc biệt quan tâm.
-Hook video: Bỏ túi ngay công thức phối đồ tone màu Aqua Splash cực tôn da chuẩn trend mới!
+4. Thời trang công sở phong cách Girl Boss
+Trang phục tôn vinh sự tự tin và độc lập đang được phụ nữ hiện đại rất ưa chuộng cho dịp đi làm và tiệc công ty cuối năm.
+Hook video: Làm sao để mặc chuẩn thần thái Girl Boss đi làm và tiệc tất niên mà vẫn thoải mái? Xem ngay!
 
-5. Trang phục tối giản đa năng
-Giới trẻ chuộng lối sống thiết thực, ưu tiên các trang phục dễ phối đồ và tiết kiệm chi tiêu.
-Hook video: Phối ngay 5 set đồ cực sành điệu đi học đi làm chỉ với 1 chiếc áo cơ bản!
+5. Trang phục tông màu xanh Aqua Splash
+Dự báo màu sắc xu hướng của năm 2027 đang mở ra làn sóng sáng tạo các video phối đồ đón đầu thời thượng cho giới trẻ.
+Hook video: Màu hot nhất năm tới gọi tên xanh Aqua Splash, lưu ngay 3 công thức phối đồ siêu tôn da này nhé!
+
+6. Đồ phong cách Y2K và Retro thập niên 80-90
+Trào lưu hoài niệm lan tỏa mạnh mẽ từ phim ảnh và xu hướng chụp hình cổ điển giúp các món đồ phong cách thập niên cũ hút view.
+Hook video: Gợi ý set đồ chụp ảnh phong cách thập niên 90 cực chất mà giá hạt dẻ cho các nàng!
 
 Xu hướng và sự kiện sắp tới:
-Thị trường nổi bật với trào lưu Y2K, màu Aqua Splash và tiêu dùng thiết thực. Người bán đang đẩy mạnh livestream và video ngắn đón đợt siêu sale 12.12 cùng mùa mua sắm Tết cận kề.
+Nhu cầu sắm Tết 2027 bắt đầu bùng nổ, doanh số TMĐT dịp Tết ước tính có thể tăng 26% với tổng chi tiêu trực tuyến dự báo vượt 148.000 tỷ đồng. Các sàn thương mại điện tử đẩy mạnh xu hướng mua sắm kết hợp giải trí, đây là thời điểm vàng để đẩy mạnh video ngắn và livestream thời trang Tết.
 
-Báo cáo đầy đủ: https://github.com/gosutank183/bao-cao-shopee/blob/main/bao-cao/2026-12-04.md
+Báo cáo đầy đủ: https://github.com/gosutank183/bao-cao-shopee/blob/main/bao-cao/2026-12-05.md
