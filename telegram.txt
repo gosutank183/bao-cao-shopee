@@ -1,27 +1,31 @@
-📊 Báo cáo thời trang hot – 14/12/2026
+📊 Báo cáo thời trang hot – 16/12/2026
 
-1. Áo dài cách tân đón Tết
-Xu hướng tôn vinh di sản và thời trang lễ hội Tết đang được quan tâm mạnh mẽ qua các tuần lễ văn hóa.
-Hook: Đừng vội mua áo dài Tết nếu bạn chưa biết 3 mẫu áo dài cách tân không sợ lỗi mốt này!
+1. Áo dài diện Tết truyền thống và cách tân
+Nhu cầu mua sắm phục vụ Tết bắt đầu bước vào giai đoạn tăng tốc sớm trên chợ mạng.
+Hook: Đừng đợi cận Tết mới đặt may áo dài, xem ngay mẫu tôn dáng chụp ảnh cực xinh này nhé!
 
-2. Áo phao và áo khoác đại hàn
-Miền Bắc bước vào đợt rét kỷ lục từ đầu mùa với nhiệt độ giảm sâu, nhu cầu mua đồ ấm cấp bách tăng cao.
-Hook: Hà Nội rét dưới 14 độ, mặc gì vừa ấm vừa nhẹ mà không bị cồng kềnh như gấu bông?
+2. Bốt cao cổ giữ ấm
+Xu hướng phụ kiện phối đồ mùa đông tạo phong cách thanh lịch và cản gió lạnh hiệu quả.
+Hook: Hack chân dài thêm năm phân mà không hề lộ bắp chân to chỉ nhờ đúng đôi bốt này!
 
-3. Đồ len cổ điển phong cách thế hệ trước
-Giới trẻ rộ trào lưu tìm về phong cách hoài cổ ấm cúng thay vì những kiểu đồ ngắn hạn trên sàn diễn.
-Hook: Bí quyết phối đồ len kiểu cổ điển của các bà nhưng lên dáng lại chuẩn tiểu thư sành điệu!
+3. Áo khoác đại hàn chống rét đậm
+Miền Bắc đón liên tiếp các đợt không khí lạnh tăng cường với mức nhiệt giảm xuống dưới 11 độ.
+Hook: Hà Nội lạnh sâu dưới 11 độ rồi, ra đường mà thiếu chiếc áo giữ nhiệt này là run cầm cập ngay!
 
-4. Thời trang quốc tế giá rẻ dưới 1 triệu đồng
-Nhóm hàng thời trang kho ngoại giá bình dân vừa đạt doanh thu khủng hơn 6.200 tỷ đồng trên sàn Shopee.
-Hook: Mở hộp set đồ kho quốc tế chưa tới 300 cành xem chất lượng có giống như hình mẫu không nha!
+4. Quần dài mùa đông tôn dáng
+Xu hướng thời trang giữ ấm cho phái nữ công sở cần tìm trang phục thanh lịch vừa trẻ vừa sang.
+Hook: Muốn mặc ấm mùa đông mà đôi chân nhìn vẫn thon dài miên man thì chọn ngay mẫu quần này!
 
-5. Combo thời trang cơ bản dễ phối lại
-Người trẻ thắt chặt ví tiền và ưu tiên trang phục tiện dụng, mặc được nhiều dịp thay vì mua sắm lãng phí.
-Hook: Chỉ với 1 chiếc chân váy và 3 cách biến tấu mặc cả tuần không trùng lặp, cực tiết kiệm!
+5. Tất da chân màu sắc
+Phụ kiện tạo điểm nhấn nổi bật cho các bộ trang phục dạo phố trong những ngày thời tiết se lạnh.
+Hook: Đừng phối đồ mùa lạnh một màu nữa, thử ngay món đồ giúp bạn nổi bật giữa phố đông này!
+
+6. Combo set đồ nam diện tiệc cuối năm
+Người mua có xu hướng chốt đơn các tổ hợp trang phục phối sẵn để tiết kiệm thời gian phối đồ.
+Hook: Đi tất niên cuối năm muốn trông thật bảnh bao mà lười chọn đồ thì xem ngay combo chuẩn này!
 
 Xu hướng và sự kiện sắp tới:
-Thị trường thương mại điện tử Tết 2027 được đơn vị phân tích Metric ước tính có thể đạt doanh số hơn 148.000 tỷ đồng với sức mua dồn dập trước Tết.
-Affiliate nên lên video sớm để đón đầu đợt mua sắm tháng khuyến mại cuối năm, đồng thời tránh rủi ro nghẽn giao hàng cận Tết.
+Sức mua Tết tăng tốc kéo theo áp lực giao vận lớn trên các sàn thương mại điện tử.
+Người tiêu dùng chú trọng nguồn gốc uy tín và các chương trình livestream ưu đãi cuối năm.
 
-Báo cáo đầy đủ: https://github.com/gosutank183/bao-cao-shopee/blob/main/bao-cao/2026-12-14.md
+Báo cáo đầy đủ: https://github.com/gosutank183/bao-cao-shopee/blob/main/bao-cao/2026-12-16.md
