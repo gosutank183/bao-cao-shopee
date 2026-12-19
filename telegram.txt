@@ -1,31 +1,26 @@
-📊 Báo cáo thời trang hot – 18/12/2026
+📊 Báo cáo thời trang hot – 19/12/2026
 
-1. Áo khoác phao, áo khoác đại hàn
-Lý do: Miền Bắc đón nhiều đợt rét tăng cường liên tiếp, nền nhiệt có nơi giảm dưới 11 độ làm bùng nổ nhu cầu đồ ấm.
-Hook: Miền Bắc xuống 11 độ rồi, ra đường mà thiếu chiếc áo phao này thì chịu sao nổi!
+1. Áo khoác phao đại hàn
+Đợt rét đậm đang đổ bộ khiến nhiệt độ miền Bắc hạ sâu xuống ngưỡng chín độ, đẩy mạnh nhu cầu giữ ấm tức thì.
+Hook: Hà Nội xuống chín độ rồi, đừng ra đường nếu chưa chuẩn bị chiếc áo phao cứu cánh này!
 
-2. Bốt cao cổ mùa đông
-Lý do: Xu hướng thời trang tôn dáng mùa lạnh được báo chí thời trang tích cực lăng xê vào dịp cuối năm.
-Hook: Hack chân thon dài đỉnh chóp mùa rét chỉ với một đôi bốt cao cổ cực chuẩn form này.
+2. Áo len dệt kim phối nhiều lớp
+Xu hướng thời trang nữ ưa chuộng phong cách gọn gàng, tôn dáng nhưng vẫn chống chọi tốt với các đợt không khí lạnh tăng cường.
+Hook: Mặc ba lớp áo mà nhìn vẫn thanh mảnh, xem ngay bí quyết phối đồ không lo cộm dáng!
 
-3. Tất da chân sắc màu
-Lý do: Điểm nhấn phối đồ cá tính theo dự báo xu hướng thời trang cho mùa lễ hội và dịp năm mới.
-Hook: Đừng chỉ mang tất đen đơn điệu nữa, diện ngay tất màu trendy này để nâng tầm cả set đồ!
+3. Set đồ diện Tết và du xuân
+Sức mua chuẩn bị đón Tết trên sàn thương mại điện tử đang bước vào chu kỳ tăng tốc, người mua có tâm lý sắm đồ sớm để tránh nghẽn ship.
+Hook: Đừng đợi sát Tết mới cuống cuồng tìm đồ, ngắm ngay set đồ du xuân hack tuổi này nhé!
 
-4. Quần dài mùa đông ống suông, vải dạ
-Lý do: Xu hướng thời trang thanh lịch, giữ nhiệt tốt và che khuyết điểm rất được lòng chị em dịp lạnh.
-Hook: Chiếc quần dài che mọi khuyết điểm chân mà vẫn ấm áp tuyệt đối cho mùa đông năm nay.
+4. Thời trang thiết kế cao cấp
+Thị trường sàn số đang chuyển hướng sang các mặt hàng giá trị cao và chú trọng chất lượng thật thay vì chạy đua đồ giá rẻ.
+Hook: Dừng mua đồ rẻ kém chất lượng, đây là kiểu áo khoác chuẩn phom cực sang cho nàng!
 
-5. Áo dài cách tân đón Tết
-Lý do: Thị trường thương mại điện tử bắt đầu tăng tốc mua sắm đón Tết, trang phục truyền thống vào đợt săn đón mạnh.
-Hook: Chưa đến Tết nhưng mẫu áo dài cách tân này đã bắt đầu cháy hàng, sắm sớm kẻo hết size!
-
-6. Trang phục họa tiết hoa rực rỡ
-Lý do: Nhu cầu diện đồ chụp ảnh và du xuân mùa hoa cuối năm đang dần tăng nhiệt theo định hướng truyền thông.
-Hook: Đi chơi tiệc tùng cuối năm muốn nổi bật nhất hội thì tham khảo ngay set đồ hoa rực rỡ này nhé!
+5. Đồ chất liệu thân thiện môi trường
+Phong cách tiêu dùng xanh ngày càng được nhiều bạn trẻ lựa chọn như một thói quen mua sắm lâu dài và văn minh.
+Hook: Vừa mặc đẹp vừa chung tay bảo vệ hành tinh, bạn đã thử phong cách thời trang xanh này chưa?
 
 Xu hướng và sự kiện sắp tới:
-Nhu cầu đồ ấm mùa đông tiếp tục giữ nhiệt khi miền Bắc đối mặt các đợt rét sâu kỷ lục.
-Sức mua chuẩn bị cho Tết tăng tốc mạnh, nên đẩy sớm video thời trang lễ hội trước áp lực quá tải vận chuyển cuối năm.
+Mùa sắm Tết đang chạy nước rút mạnh mẽ trong khi áp lực vận hành giao hàng tăng cao, kết hợp cùng thời tiết rét sâu tại miền Bắc thúc đẩy lượng đơn thời trang ấm và trang phục lễ hội tăng trưởng rõ rệt.
 
-Báo cáo đầy đủ: https://github.com/gosutank183/bao-cao-shopee/blob/main/bao-cao/2026-12-18.md
+Báo cáo đầy đủ: https://github.com/gosutank183/bao-cao-shopee/blob/main/bao-cao/2026-12-19.md
