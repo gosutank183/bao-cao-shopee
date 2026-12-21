@@ -1,27 +1,26 @@
-📊 Báo cáo thời trang hot – 20/12/2026
+📊 Báo cáo thời trang hot – 21/12/2026
 
-1. Áo khoác chần bông thay thế lông vũ
-Lý do: Miền Bắc đón không khí lạnh cực mạnh khiến nhiệt độ hạ sâu chỉ còn 9 độ C, kết hợp xu hướng chuộng chất liệu nhân tạo mới thân thiện môi trường.
-Hook video: Nhiệt độ ngoài trời chạm đáy 9 độ C, mặc mẫu áo khoác giữ nhiệt siêu nhẹ này ấm bất chấp gió lạnh!
+1. Áo khoác đại hàn / áo khoác dáng dài
+Miền Bắc đón đợt lạnh sâu tới 9 độ C kết hợp xu hướng diện áo khoác ấm áp thịnh hành.
+Hook: Hà Nội lạnh buốt 9 độ, xem ngay chiếc áo khoác ấm áp giúp bạn vừa ấm vừa sang chảnh này nhé!
 
-2. Tất da chân và quần tất màu sắc
-Lý do: Xu hướng thời trang chuyển giao năm mới đang lăng xê mạnh mẽ các phụ kiện tất màu sắc rực rỡ tạo phong cách riêng cho giới trẻ.
-Hook video: Bỏ qua kiểu quần tất đen cơ bản đi, phối ngay mẫu tất màu sắc này để bộ đồ đông nổi bật hẳn lên!
+2. Bốt mũi bằng
+Phụ kiện đi kèm hoàn hảo với trang phục mùa đông, đảm bảo sự thoải mái và ấm áp.
+Hook: Tạm biệt giày cao gót đau chân, bốt mũi bằng chính là chân ái đi lại cả ngày cực êm!
 
-3. Áo dài truyền thống và cách tân đón Tết
-Lý do: Nhu cầu sắm Tết bắt đầu bước vào giai đoạn tăng tốc trên sàn thương mại điện tử, đồng thời làn sóng thời trang tôn vinh áo dài đang lan tỏa mạnh.
-Hook video: Đừng đợi sát Tết mới đặt may áo dài kẻo chậm đơn, nghía ngay mẫu cực tôn dáng này nhé!
+3. Chân váy mùa đông tôn dáng
+Các mẫu chân váy dạ, len giữ ấm tốt giúp tôn dáng trong ngày giá rét.
+Hook: Muốn diện chân váy mùa lạnh mà sợ dìm dáng, thử ngay các kiểu váy này nhé!
 
-4. Set đồ nỉ lót bông và đồ len dày
-Lý do: Đợt rét đậm rét hại kéo dài diện rộng ở miền Bắc với nền nhiệt vùng núi dưới 11 độ C làm bùng nổ nhu cầu đồ giữ ấm cơ thể.
-Hook video: Rét đậm ập tới bất ngờ, đây là set nỉ lót bông vừa cứu ấm vừa giữ dáng cực thon gọn!
+4. Tất da chân sắc màu
+Phụ kiện màu nổi tạo điểm nhấn phá cách cho trang phục đông ấm áp cuối năm.
+Hook: Đừng chỉ mang tất đen nhàm chán, thử ngay tất màu nổi bật để nâng tầm trang phục đông!
 
-5. Thời trang chú trọng chất liệu bền vững
-Lý do: Thị trường thương mại điện tử đang bước qua giai đoạn phá giá rẻ, người mua ưu tiên sản phẩm có chất liệu cao cấp và dùng được bền lâu.
-Hook video: Hết thời mua đồ giá rẻ mặc vài hôm là giãn, chất liệu xịn này mới giúp bạn mặc sang cả năm!
+5. Đồ diện chụp ảnh Tết
+Người trẻ bắt đầu rục rịch săn đón trang phục đón năm mới và chụp ảnh Tết.
+Hook: Đợi cận Tết mới mua là vừa hết size vừa tắc vận chuyển, xem ngay mẫu đồ diện Tết siêu xinh này!
 
-Xu hướng và sự kiện sắp tới:
-Đợt rét hại kỷ lục tại miền Bắc là đòn bẩy lớn thúc đẩy sức mua toàn bộ ngách đồ đông giữ nhiệt.
-Sức mua chuẩn bị cho Tết Nguyên đán đang tăng nhanh, các video ngắn nên điều hướng khách chốt đơn sớm để tránh rủi ro quá tải khâu giao hàng dịp cuối năm.
+Xu hướng: Thời tiết miền Bắc rét đậm đến hết năm thúc đẩy mạnh nhu cầu giữ ấm; thị trường chuyển hướng chuộng chất liệu và phom dáng bền đẹp thay vì chỉ ép giá rẻ.
+Mùa vụ: Giai đoạn mua sắm Tết Nguyên đán đang tăng tốc nhanh chóng, cần tập trung làm video sớm để đón đầu nhu cầu trước khi đơn vị vận chuyển quá tải.
 
-Báo cáo đầy đủ: https://github.com/gosutank183/bao-cao-shopee/blob/main/bao-cao/2026-12-20.md
+Báo cáo đầy đủ: https://github.com/gosutank183/bao-cao-shopee/blob/main/bao-cao/2026-12-21.md
