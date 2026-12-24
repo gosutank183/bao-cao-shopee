@@ -1,31 +1,26 @@
-📊 Báo cáo thời trang hot – 23/12/2026
+📊 Báo cáo thời trang hot – 24/12/2026
 
-1. Áo dài diện Tết truyền thống và cách tân
-Nhu cầu sắm Tết sớm tăng vọt, các sàn thương mại điện tử ghi nhận lượng tiêu thụ xấp xỉ 70.000 bộ mỗi ngày dù còn hơn một tháng nữa mới sang năm mới.
-Hook video: Đừng đợi sát Tết mới cuống cuồng tìm đồ, ba mẫu áo dài tôn dáng đang cháy hàng này bạn phải xem ngay!
+1. Áo dài Tết Đinh Mùi
+Lượt tìm kiếm tăng vọt, doanh số ước tính gần 70.000 bộ mỗi ngày trên các sàn thương mại điện tử.
+Hook: Bí quyết chọn áo dài du xuân vừa tôn dáng vừa chụp ảnh cực xinh dịp Tết này!
 
-2. Áo phao thông minh tích hợp nhiều ngăn
-Xu hướng đồ ấm đa năng nở rộ khi vừa giữ ấm tốt vừa có nhiều túi chứa đồ tiện lợi cho các chuyến đi chơi xa cuối năm.
-Hook video: Cứu tinh cho team thích đi du lịch mùa lạnh, vừa ấm áp vừa không lo hành lý bị quá cước!
+2. Áo phao đa năng tích hợp nhiều ngăn
+Sản phẩm tiện ích giúp người đi máy bay giải quyết lo ngại vượt trọng lượng hành lý khi di chuyển.
+Hook: Mẹo đi máy bay không lo hành lý quá cước nhờ chiếc áo phao thần kỳ này!
 
 3. Chân váy mùa đông tôn dáng
-Nhu cầu phối đồ ấm mà vẫn giữ được vóc dáng thon gọn đang là xu hướng tìm kiếm hàng đầu của phái nữ trong đợt lạnh.
-Hook video: Mặc chân váy mùa đông sợ bị dìm dáng thì phải lưu ngay công thức phối cực đỉnh này!
+Thiết kế vừa giữ ấm vừa tôn đường nét cơ thể, đáp ứng nhu cầu mặc đẹp trong những ngày giá lạnh.
+Hook: Phối đồ mùa đông đỉnh cao với 5 kiểu chân váy siêu hack dáng chị em nhất định phải có!
 
-4. Áo khoác ấm kết hợp bốt mũi bằng
-Công thức phối đồ đường phố thời thượng từ các tín đồ quốc tế đang tạo làn sóng yêu thích của giới trẻ Việt Nam dịp rét đậm.
-Hook video: Học ngay cách phối áo khoác cùng bốt mũi bằng cực sang chảnh, bước ra đường là thu hút mọi ánh nhìn!
+4. Trang phục chất liệu giữ ấm (Dạ, len, phao)
+Nhu cầu tăng mạnh do miền Bắc đón liên tiếp các đợt không khí lạnh rét đậm dịp Giáng sinh.
+Hook: Miền Bắc chuyển rét đậm, đây là những item giữ ấm vừa sang vừa ấm chị em nên mua ngay!
 
-5. Tất da chân sắc màu mùa lễ hội
-Phụ kiện màu sắc nổi bật đang trở thành điểm nhấn thời trang thu đông giúp trang phục dạo phố thêm ấn tượng.
-Hook video: Biến hóa ngay cho bộ đồ mùa đông bớt tẻ nhạt bằng kiểu tất màu cực kỳ cá tính này!
-
-6. Trang phục dạ hội và đồ tiệc sắc màu ngọt ngào
-Các bộ sưu tập thời trang mang hơi thở tươi tắn phục vụ Giáng sinh và tiệc mừng năm mới đang hút khách rõ rệt.
-Hook video: Đi chơi countdown mặc gì cho xinh, ba gợi ý đồ màu ngọt ngào này sẽ giúp bạn nổi bật nhất hội bạn!
+5. Thời trang nữ phong cách lễ hội
+Trang phục mang màu sắc tươi sáng phù hợp không khí tiệc tùng cuối năm được giới trẻ ưa chuộng.
+Hook: Gợi ý outfit đi chơi Noel và tiệc tùng cuối năm vừa ngọt ngào vừa cuốn hút!
 
 Xu hướng và sự kiện sắp tới:
-Miền Bắc đang đón các đợt không khí lạnh rất mạnh với nhiệt độ giảm xuống tận 9 độ C kéo dài qua Giáng sinh đến hết năm, nhu cầu mua đồ ấm cực cao.
-Thị trường Tết trực tuyến ước tính đạt quy mô rất lớn với tâm lý chuộng hàng nội địa và sắm đồ Tết sớm của người dùng số.
+Nhu cầu sắm Tết trực tuyến đến sớm với dự báo thị trường đạt hơn 148.000 tỷ đồng. Người tiêu dùng ưu tiên sản phẩm Việt uy tín thay vì cạnh tranh giá rẻ. Đợt rét đậm tại miền Bắc tiếp tục thúc đẩy nhu cầu thời trang thu đông.
 
-Báo cáo đầy đủ: https://github.com/gosutank183/bao-cao-shopee/blob/main/bao-cao/2026-12-23.md
+Báo cáo đầy đủ: https://github.com/gosutank183/bao-cao-shopee/blob/main/bao-cao/2026-12-24.md
