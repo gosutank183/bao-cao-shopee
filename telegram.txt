@@ -1,26 +1,28 @@
-📊 Báo cáo thời trang hot – 24/12/2026
+📊 Báo cáo thời trang hot – 25/12/2026
 
-1. Áo dài Tết Đinh Mùi
-Lượt tìm kiếm tăng vọt, doanh số ước tính gần 70.000 bộ mỗi ngày trên các sàn thương mại điện tử.
-Hook: Bí quyết chọn áo dài du xuân vừa tôn dáng vừa chụp ảnh cực xinh dịp Tết này!
+1. Áo dài Tết
+Sức mua bùng nổ với kỷ lục gần 70.000 bộ bán ra chỉ trong một ngày sale 12.12 và là từ khóa hot top đầu.
+Hook video: Top mẫu áo dài Tết đang làm mưa làm gió giúp chị em xinh xắn đón xuân!
 
-2. Áo phao đa năng tích hợp nhiều ngăn
-Sản phẩm tiện ích giúp người đi máy bay giải quyết lo ngại vượt trọng lượng hành lý khi di chuyển.
-Hook: Mẹo đi máy bay không lo hành lý quá cước nhờ chiếc áo phao thần kỳ này!
+2. Chân váy mùa đông tôn dáng
+Thời tiết miền Bắc chuyển rét đậm khiến các kiểu chân váy giữ ấm vừa tôn dáng được tìm kiếm mạnh.
+Hook video: Mẹo diện chân váy mùa đông vừa giữ ấm lại hack dáng đỉnh cao!
 
-3. Chân váy mùa đông tôn dáng
-Thiết kế vừa giữ ấm vừa tôn đường nét cơ thể, đáp ứng nhu cầu mặc đẹp trong những ngày giá lạnh.
-Hook: Phối đồ mùa đông đỉnh cao với 5 kiểu chân váy siêu hack dáng chị em nhất định phải có!
+3. Áo phao tích hợp nhiều ngăn
+Sản phẩm thông minh hot nhờ khả năng tối ưu hành lý, giải quyết lo ngại quá cước khi đi máy bay cuối năm.
+Hook video: Tuyệt chiêu bay không lo quá cân hành lý nhờ chiếc áo phao nhiều ngăn siêu tiện!
 
-4. Trang phục chất liệu giữ ấm (Dạ, len, phao)
-Nhu cầu tăng mạnh do miền Bắc đón liên tiếp các đợt không khí lạnh rét đậm dịp Giáng sinh.
-Hook: Miền Bắc chuyển rét đậm, đây là những item giữ ấm vừa sang vừa ấm chị em nên mua ngay!
+4. Trang phục Thu Đông sắc màu lễ hội
+Các thiết kế mang phong cách không khí lễ hội cuối năm thu hút sự chú ý lớn từ giới trẻ.
+Hook video: Gợi ý phối đồ mùa lễ hội vừa rực rỡ vừa ấm áp cho mùa Noel này!
 
-5. Thời trang nữ phong cách lễ hội
-Trang phục mang màu sắc tươi sáng phù hợp không khí tiệc tùng cuối năm được giới trẻ ưa chuộng.
-Hook: Gợi ý outfit đi chơi Noel và tiệc tùng cuối năm vừa ngọt ngào vừa cuốn hút!
+5. Thời trang may đo và thương hiệu Việt
+Sức mua đồ Việt tăng cao trên các sàn TMĐT dịp cận Tết nhờ sự ưu tiên dành cho thiết kế nội địa.
+Hook video: Lý do các thiết kế thời trang Việt lại cực hot dịp mua sắm Tết năm nay!
 
 Xu hướng và sự kiện sắp tới:
-Nhu cầu sắm Tết trực tuyến đến sớm với dự báo thị trường đạt hơn 148.000 tỷ đồng. Người tiêu dùng ưu tiên sản phẩm Việt uy tín thay vì cạnh tranh giá rẻ. Đợt rét đậm tại miền Bắc tiếp tục thúc đẩy nhu cầu thời trang thu đông.
+Nhu cầu sắm Tết 2027 khởi động sớm với dự báo doanh số trực tuyến đạt trên 148.000 tỷ đồng.
+Các đợt rét đậm kéo dài dịp Giáng sinh và cận Tết là cơ hội lớn để đẩy mạnh mặt hàng thời trang giữ ấm.
+Hình thức mua sắm giải trí Shoppertainment tiếp tục dẫn dắt xu hướng chi tiêu của giới trẻ.
 
-Báo cáo đầy đủ: https://github.com/gosutank183/bao-cao-shopee/blob/main/bao-cao/2026-12-24.md
+Báo cáo đầy đủ: https://github.com/gosutank183/bao-cao-shopee/blob/main/bao-cao/2026-12-25.md
