@@ -1,23 +1,30 @@
-📊 Báo cáo thời trang hot – 26/12/2026
+📊 Báo cáo thời trang hot – 27/12/2026
 
-1. Áo dài Tết 2027
-Lý do: Lọt top tìm kiếm cao điểm Tết, ghi nhận sức mua gần 70.000 bộ trong đợt sale vừa qua.
-Hook video: Bắt trend diện áo dài Tết 2027: Mẫu vừa xinh vừa sang cho chị em du xuân!
+1. Áo dài Tết Nguyên đán
+Lượng mua đạt gần 70.000 bộ trong ngày sale 12.12 vừa qua và tiếp tục nằm trong nhóm mặt hàng được tìm kiếm nhiều nhất.
+Hook video: Còn hơn một tháng nữa mới Tết nhưng không đặt mẫu áo dài này sớm thì sát ngày chắc chắn hết size đẹp.
 
-2. Chân váy mùa đông tôn dáng
-Lý do: Xu hướng thời trang giữ ấm nhưng vẫn đảm bảo giấu khuyết điểm hack dáng cực tốt.
-Hook video: Top chân váy mùa đông hack dáng cực đỉnh chị em không thể bỏ qua!
+2. Áo phao đại hàn và áo khoác dày
+Miền Bắc đón các đợt không khí lạnh liên tiếp khiến nền nhiệt giảm sâu dưới 10 độ C, làm bùng nổ nhu cầu mua đồ giữ ấm.
+Hook video: Hà Nội vừa hạ xuống dưới 10 độ C, mặc gì để vừa ấm tuyệt đối vừa không bị cồng kềnh như gấu bông.
 
-3. Trang phục Thu Đông và Lễ hội
-Lý do: Miền Bắc rét đậm dưới 10 độ C cùng không khí lễ hội cuối năm đẩy mạnh nhu cầu sắm đồ ấm.
-Hook video: Miền Bắc rét dưới 10 độ: Phối đồ thu đông đi chơi lễ sao cho vừa ấm vừa sang?
+3. Áo phao tiện ích nhiều ngăn chứa
+Sản phẩm công năng đang gây chú ý nhờ giải pháp giúp hành khách chứa đồ tiện lợi, tránh nguy cơ quá cân hành lý khi bay.
+Hook video: Bí quyết xếp cả tủ đồ lên khoang máy bay về quê ăn Tết mà không bao giờ lo bị tính thêm phí hành lý.
 
-4. Thời trang thổ cẩm truyền thống
-Lý do: Nét đẹp văn hóa truyền thống trở thành điểm nhấn tại các sự kiện thời trang dịp cuối năm.
-Hook video: Xu hướng thời trang thổ cẩm độc đáo nâng tầm phong cách dịp cuối năm!
+4. Chân váy mùa đông tôn dáng
+Xu hướng trang phục giữ ấm thanh lịch cho mùa lạnh được quan tâm nhờ khả năng phối đồ linh hoạt và tôn dáng.
+Hook video: Mùa đông mặc chân váy thế nào để chân trông dài hơn mà vẫn ấm áp suốt cả ngày.
+
+5. Đồ bộ Thu Đông phong cách lễ hội
+Bộ sưu tập mang màu sắc ngọt ngào đón mùa lễ hội và tiệc tùng cuối năm đang được truyền thông và giới trẻ hưởng ứng.
+Hook video: Đi tiệc tất niên hay dạo phố ngày cuối năm, mặc set đồ tông màu ngọt ngào này bảo đảm nổi bật nhất khung hình.
+
+6. Trang phục phong cách tối giản thanh lịch
+Làn sóng phối đồ đơn giản mà sang trọng được chú ý mạnh từ phong cách ăn mặc tinh tế của người nổi tiếng dịp cuối năm.
+Hook video: Công thức phối đồ tối giản toát lên khí chất quý phái đón năm mới mà không tốn nhiều chi phí.
 
 Xu hướng và sự kiện sắp tới:
-Người Việt đẩy mạnh mua sắm Tết sớm, doanh số trực tuyến dự báo vượt 148.000 tỷ đồng.
-Đợt không khí lạnh mạnh dịp Tết Dương lịch là cơ hội vàng để đẩy mạnh thời trang giữ ấm và đồ mặc Tết.
+Thị trường tiêu dùng trực tuyến mùa Tết 2027 ước tính có thể vượt 148.000 tỷ đồng, người dân bắt đầu sắm Tết rất sớm ngay từ trước Tết Dương lịch. Thời trang hàng Việt cùng hình thức mua sắm kết hợp giải trí tiếp tục là động lực mua hàng lớn nhất hiện nay.
 
-Báo cáo đầy đủ: https://github.com/gosutank183/bao-cao-shopee/blob/main/bao-cao/2026-12-26.md
+Báo cáo đầy đủ: https://github.com/gosutank183/bao-cao-shopee/blob/main/bao-cao/2026-12-27.md
