@@ -1,26 +1,26 @@
-📊 Báo cáo thời trang hot – 28/12/2026
+📊 Báo cáo thời trang hot – 29/12/2026
 
-1. Áo dài Tết
-Nhu cầu sắm Tết sớm bùng nổ với gần 70.000 bộ áo dài chốt đơn trong đợt sale vừa qua và liên tục đứng top tìm kiếm trên các sàn thương mại điện tử.
-Hook: Bí quyết chọn áo dài Tết xinh lung linh mà không lo loè loẹt cho mùa Tết năm nay!
+1. Áo dài Tết truyền thống và cách tân
+Nhu cầu mua sớm bùng nổ mạnh mẽ, ghi nhận gần 70.000 bộ được chốt đơn trong dịp sale 12/12 và đứng đầu top tìm kiếm mua sắm Tết.
+Hook: Đừng vội mua áo dài Tết nếu bạn chưa biết 3 mẹo chọn phom che khuyết điểm này!
 
-2. Trang phục giữ nhiệt
-Miền Bắc bước vào đợt rét đậm dưới 10 độ C khiến các dòng quần áo giữ nhiệt thoát ế và tăng mạnh doanh số.
-Hook: Rét dưới 10 độ C ở Hà Nội thì mặc gì vừa ấm vừa thời trang?
+2. Đồ giữ nhiệt và trang phục mùa đông
+Miền Bắc đón các đợt không khí lạnh tăng cường gây mưa rét diện rộng, đẩy lượng tìm kiếm quần áo giữ ấm lên cao.
+Hook: Trời miền Bắc rét dưới 10 độ, học ngay cách phối đồ giữ nhiệt vừa ấm vừa tôn dáng này nhé!
 
 3. Chân váy mùa đông tôn dáng
-Các kiểu chân váy mùa đông vừa che khuyết điểm vừa giữ ấm đang được phái đẹp tìm kiếm nhiều để phối đồ đi làm, đi chơi.
-Hook: 5 kiểu chân váy mùa đông che khuyết điểm đỉnh nhất mà chị em nhất định phải có!
+Nội dung gợi ý phối chân váy giữ ấm kết hợp tôn dáng đang là xu hướng được chị em quan tâm khi thời tiết chuyển lạnh.
+Hook: Mặc chân váy mùa đông thế nào để không bị lộ bụng mà vẫn ấm? Xem ngay nhé!
 
-4. Thời trang phong cách lễ hội
-Các bộ sưu tập thời trang thu đông mang sắc màu ấm áp cùng hơi thở lễ hội cuối năm đang thu hút sự chú ý của giới trẻ.
-Hook: Gợi ý outfit đi party cuối năm chuẩn gu sang chảnh cho các nàng!
+4. Set trang phục lễ hội sắc màu ngọt ngào
+Các thương hiệu may mặc nội địa tung ra nhiều bộ sưu tập rực rỡ đón mùa lễ hội và Tết, thu hút bạn trẻ sắm đồ tiệc tùng.
+Hook: Bật mí 3 set đồ đón Tết cực ngọt ngào từ thương hiệu Việt giúp bạn nổi bật trong mọi bữa tiệc!
 
-5. Thời trang hàng Việt diện Tết
-Sức mua thời trang hàng Việt tăng cao dịp cận Tết, nhiều gian hàng thương hiệu Việt đạt mốc hàng nghìn đơn.
-Hook: Top 3 thương hiệu thời trang Việt giá rẻ chất lượng đỉnh để sắm diện Tết!
+5. Đồ thời trang phong cách thập niên 2000 (Y2K)
+Trào lưu hoài niệm phong cách Y2K tiếp tục thịnh hành và tạo xu hướng mạnh mẽ trong cộng đồng giới trẻ Gen Z.
+Hook: Bạn có biết món đồ thập niên 2000 nào đang quay trở lại càn quét tủ đồ giới trẻ không?
 
-Xu hướng và sự kiện sắp tới:
-Người tiêu dùng đẩy mạnh mua sắm Tết sớm trước mùa Tết 2027. Thị trường mua sắm trực tuyến cuối năm bùng nổ mạnh mẽ, tập trung vào hàng thời trang Việt và trang phục giữ nhiệt mùa đông.
+Xu hướng nổi bật: Sức mua đồ Tết trực tuyến tăng tốc rất sớm trước cả kỳ nghỉ Tết Dương lịch với dự báo doanh số mua sắm Tết trên mạng có thể vượt 148.000 tỷ đồng theo ước tính thị trường.
+Cơ hội video ngắn: Tập trung mạnh vào nội dung Shoppertainment với các chủ đề phối đồ mặc ấm ứng phó đợt rét đậm và gợi ý trang phục áo dài đón Tết.
 
-Báo cáo đầy đủ: https://github.com/gosutank183/bao-cao-shopee/blob/main/bao-cao/2026-12-28.md
+Báo cáo đầy đủ: https://github.com/gosutank183/bao-cao-shopee/blob/main/bao-cao/2026-12-29.md
