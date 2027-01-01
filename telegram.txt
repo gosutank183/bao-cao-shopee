@@ -1,25 +1,26 @@
-📊 Báo cáo thời trang hot – 31/12/2026
+📊 Báo cáo thời trang hot – 01/01/2027
 
-1. Áo dài truyền thống và áo dài cách tân
-Nhu cầu sắm đồ đón Tết Nguyên đán đang tăng vọt từ sớm, ghi nhận gần 70.000 bộ áo dài đã được chốt đơn trong đợt sale 12/12 vừa qua.
-Hook video: Chưa bước qua Tết Dương lịch mà mẫu áo dài này đã cháy hàng liên tục, chị em không chốt sớm là không kịp có đồ chụp ảnh Tết!
+1. Trang phục dạo phố mùa đông (Áo phao, áo len, áo giữ ấm)
+Lý do: Miền Bắc liên tục đón không khí lạnh mạnh gây rét đậm dịp Tết Dương lịch và đầu năm 2027.
+Hook video: Gió lạnh tràn về rồi, phối ngay 3 set đồ dạo phố vừa ấm vừa đẹp chuẩn sao!
 
-2. Áo phao đại hàn và áo khoác chần bông dày (dựa trên xu hướng)
-Khu vực miền Bắc liên tiếp đón các đợt không khí lạnh mạnh gây mưa và rét đậm, nhiệt độ Hà Nội dự báo xuống dưới 10 độ C.
-Hook video: Miền Bắc chuyển rét đậm dưới 10 độ rồi, đây là chiếc áo phao giữ nhiệt cứu tinh cho ai mê mặc đẹp mà lại sợ lạnh!
+2. Thời trang phong cách Y2K (Hoài niệm năm 2000)
+Lý do: Trào lưu hoài niệm thời trang thập niên 2000 vẫn giữ sức hút rất mạnh đối với giới trẻ.
+Hook video: Cách lên đồ chuẩn style Y2K hoài niệm cực ngầu cho Gen Z tuần này!
 
-3. Đầm tiệc và trang phục phong cách lễ hội (dựa trên xu hướng)
-Xu hướng diện đồ rực rỡ đón không khí tiệc tùng cuối năm và du xuân đang được các thương hiệu thời trang thúc đẩy mạnh mẽ.
-Hook video: Đừng tìm kiếm đâu xa nữa, diện ngay chiếc đầm lộng lẫy này là chiếm trọn mọi ánh nhìn trong buổi tất niên sắp tới!
+3. Thời trang công sở thanh lịch và trẻ trung
+Lý do: Nhu cầu đổi mới phong cách đi làm đầu năm với các thiết kế hiện đại, thanh lịch tăng cao.
+Hook video: Gợi ý 4 set đồ công sở hack tuổi, đi làm sang đỉnh cao đầu năm mới!
 
-4. Thời trang hoài cổ thập niên 2000 hay Y2K (dựa trên xu hướng)
-Phong cách thời trang những năm 2000 tiếp tục duy trì sức nóng và truyền cảm hứng phối đồ độc đáo cho các bạn trẻ.
-Hook video: Bắt kịp phong cách hoài niệm năm 2000 cực chất chỉ với cách kết hợp trang phục vừa lạ mắt vừa quen thuộc này!
+4. Set đồ tối giản tinh tế (Đơn giản mà sang)
+Lý do: Xu hướng ăn mặc tối giản nhưng sang trọng đang là tâm điểm chú ý trên mạng xã hội.
+Hook video: Bí quyết phối đồ đơn giản mà nhìn cực sang như sao Việt!
 
-5. Set đồ tối giản từ thương hiệu Việt (dựa trên xu hướng)
-Các sàn thương mại điện tử lớn đang ưu tiên tiếp sức cho nhãn hàng nội địa trước mùa mua sắm Tết kết hợp cùng xu hướng ăn mặc tối giản tinh tế.
-Hook video: Ai nói đồ thương hiệu Việt là khó phối, diện kiểu tối giản mà sang chảnh thế này săn ngay trên Shopee cực hời!
+5. Thời trang thương hiệu Việt đón Tết 2027
+Lý do: Mùa mua sắm Tết khởi động sớm, các thương hiệu Việt đẩy mạnh sản phẩm trên Shopee.
+Hook video: Thương hiệu Việt bán chạy Shopee Tết này có gì mà ai cũng săn?
 
-Xu hướng nổi bật: Làn sóng mua sắm Tết Nguyên đán khởi động sớm chưa từng có; người trẻ chuộng phong cách tiết kiệm nhưng tối ưu trải nghiệm; đợt không khí lạnh cực mạnh bao phủ diện rộng thúc đẩy thời trang đại hàn. Mùa vụ trọng điểm sắp tới là cao điểm giỏ hàng Tết trên Shopee và các đợt rét đậm đầu năm mới.
+Xu hướng và sự kiện sắp tới:
+Nhu cầu đồ ấm thu đông tăng vọt do không khí lạnh kéo dài. Mùa mua sắm Tết 2027 trên các sàn thương mại điện tử đã khởi động sớm, tạo cơ hội cho hàng thời trang nội địa và các sản phẩm phong cách trẻ trung bùng nổ doanh số.
 
-Báo cáo đầy đủ: https://github.com/gosutank183/bao-cao-shopee/blob/main/bao-cao/2026-12-31.md
+Báo cáo đầy đủ: https://github.com/gosutank183/bao-cao-shopee/blob/main/bao-cao/2027-01-01.md
